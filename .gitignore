@@ -1,0 +1,30 @@
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.local
+laravel/.env
+nextjs/.env
+nextjs/.env.local
+
+# Dependencies & Build outputs
+laravel/vendor/
+laravel/node_modules/
+laravel/database/database.sqlite
+laravel/storage/*.key
+nextjs/node_modules/
+nextjs/.next/
+nextjs/out/
+nextjs/build/
+
+# Logs
+*.log
+laravel/storage/logs/*.log
+
+# Assessment prompt PDF (keep local only or remove if not needed in public repo)
+*.pdf
+
